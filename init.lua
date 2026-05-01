@@ -320,6 +320,7 @@ require('lazy').setup({
         { '<leader>t', group = '[T]oggle' },
         { '<leader>a', group = '[A]I / Claude Code', mode = { 'n', 'v' } },
         { '<leader>k', group = '[K]iro', mode = { 'n' } },
+        { '<leader>m', group = '[M]arks (Harpoon)', mode = { 'n' } },
         { '<leader>h', group = 'Git [H]unk', mode = { 'n', 'v' } }, -- Enable gitsigns recommended keymaps first
         { 'gr', group = 'LSP Actions', mode = { 'n' } },
       },
